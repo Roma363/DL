@@ -35,7 +35,7 @@ The final ranking will be based on the Private score.
 
 ## Deliverables
 
-- Kaggle submission (`submission.csv`) with predicted NER tags for each token.
+- Kaggle submission (`data/submission.csv`) with predicted NER tags for each token.
 - Lab notebook where you:
   - Implement and train an LSTM+Attention model.
   - Fine-tune a Transformer model.
